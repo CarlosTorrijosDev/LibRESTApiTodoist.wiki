@@ -17,7 +17,7 @@ Usage:
 
 3. Third, use desired method to obtain/set elements.
 
-   `await projectService .GetAllProjectsAsync()`
+   `await projectService.GetAllProjectsAsync()`
 
 For more information about REST API, please visit: https://developer.todoist.com/rest/v8/
 
