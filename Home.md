@@ -9,12 +9,15 @@ Usage:
    * Retry count: Max iterations for perform an operation.
    * Delay in seconds for retry: Value in seconds to wait for another try
 
-`var callerRestApiTodoist = new CallerRestApiTodoist(baseURLRESTApi, authenticationToken, retryCount, delayInSecondsForRetry);`
+   `var callerRestApiTodoist = new CallerRestApiTodoist(baseURLRESTApi, authenticationToken, retryCount, delayInSecondsForRetry);`
 
 2. Second, create an instance of Project, Task, Label or Comment service, passing it the instance of CallerRestApiTodoist created before.
 
-`var projectService = new ProjectService(callerRestApiTodoist)`
+   `var projectService = new ProjectService(callerRestApiTodoist)`
 
 3. Third, use desired method to obtain/set elements.
 
-`await projectService .GetAllProjectsAsync()`
+   `await projectService .GetAllProjectsAsync()`
+
+For more information about REST API, please visit: https://developer.todoist.com/rest/v8/
+
